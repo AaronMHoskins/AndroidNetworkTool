@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">WifiPOC</string>
+
+    <!-- Screen Titles -->
+    <string name="add_network_screen_title">Add Network</string>
+    <string name="available_network_screen_title">Networks Available</string>
+    <string name="main_screen_title">Network Utilities</string>
+</resources>
